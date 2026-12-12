@@ -10,7 +10,7 @@ This repository hosts the files of a custom [F-Droid](https://en.wikipedia.org/w
 
 1. To make use of this repository, the first thing you need to do is to install the [F-Droid store application](https://f-droid.org/F-Droid.apk) (if not installed already) on your Android device; or install some alternative client (like, for example, [Droid-ify](https://f-droid.org/es/packages/com.looker.droidify/)).
 
-2. Once you have installed the F-Droid app on your device, you need to open the following URL: [https://jr20xx.github.io/fdroid/repo](https://fdroid.link/#https://jr20xx.github.io/fdroid/repo?fingerprint=6A5594FBCBC7B01C27A549E818AE5C92C9E3C819FBB98B00BC9F1E8B9E4BFD72).
+2. Once you have installed the F-Droid app on your device, you need to open [this link](https://fdroid.link/#https://jr20xx.github.io/fdroid/repo?fingerprint=6A5594FBCBC7B01C27A549E818AE5C92C9E3C819FBB98B00BC9F1E8B9E4BFD72).
 
     Alternatively, you can scan the following QR code at the F-Droid app:
 
@@ -18,6 +18,12 @@ This repository hosts the files of a custom [F-Droid](https://en.wikipedia.org/w
       <img src="https://jr20xx.github.io/fdroid/repo/index.png" alt="My F-Droid Repo QR">
     </p>
 
-3. The previous link should open a webpage or lead you directly to the F-Droid app, where you'll be prompted to add this custom repository to the group of available repos on the F-Droid app.
+3. The previous link should open a webpage and/or lead you directly to the F-Droid app, where you'll be prompted to add this custom repository to the group of available repos on the F-Droid app.
 
 By following the guide provided above you should be able to search and install my apps from the F-Droid store and, for a more detailed guide, you can visit the official tutorial on how to add custom repositories to the F-Droid app [provided here](https://f-droid.org/es/tutorials/add-repo/), by F-Droid.
+
+### Related projects
+
+- [SplitMe](https://github.com/jr20xx/splitme)
+
+- [STK](https://github.com/jr20xx/STK)
