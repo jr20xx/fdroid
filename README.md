@@ -25,5 +25,4 @@ By following the guide provided above you should be able to search and install m
 ### Related projects
 
 - [SplitMe](https://github.com/jr20xx/splitme)
-
 - [STK](https://github.com/jr20xx/STK)
